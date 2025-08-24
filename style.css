@@ -1,0 +1,342 @@
+/* Paleta de Colores
+   Blanco: #FFFFFF
+   Gris: #808080 (Gris medio para textos) y #333333 (Gris oscuro para footer)
+   Rose Gold: #B76E79
+   Dorado: #DAA520
+   Rosa Pastel: #F8C8DC
+*/
+
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF; /* Blanco */
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: #808080; /* Gris */
+}
+
+a {
+    text-decoration: none;
+    color: #B76E79; /* Rose Gold */
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #DAA520; /* Dorado */
+}
+
+.btn-cta, .btn-submit {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #DAA520; /* Dorado */
+    color: #FFFFFF; /* Blanco */
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cta:hover, .btn-submit:hover {
+    background-color: #B76E79; /* Rose Gold */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header y Navegación --- */
+.header {
+    display: flex;
+    justify-content: center; 
+    gap: 50px; 
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #FFFFFF;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo-link {
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.logo-img {
+    height: 70px; 
+    width: auto;
+}
+
+.logo-text {
+    font-size: 2em;
+    font-weight: 600;
+    color: #B76E79; 
+}
+
+.nav-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; 
+    flex-wrap: wrap; 
+}
+
+.nav-menu li {
+    margin: 0 15px; 
+}
+
+.nav-menu a {
+    font-weight: 500;
+    color: #808080;
+    font-size: 1.1em;
+}
+
+/* --- Sección Hero (Inicio) --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1579621970563-ebec7560fd6e?q=80&w=1771&auto=format&fit=crop') no-repeat center center/cover;
+    color: #FFFFFF;
+    position: relative;
+    padding-top: 60px;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f7dfdb; 
+}
+
+.hero-content {
+    z-index: 1;
+    position: relative;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: #B76E79; 
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Estilo para el logo en la sección hero */
+.hero-logo-img {
+    height: 250px; 
+    width: auto;
+    margin: 20px auto; 
+    display: block; 
+}
+
+.hero p {
+    font-size: 1.2em;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color: #808080;
+}
+
+/* --- Secciones de Contenido (Servicios, Contacto) --- */
+section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.servicios,
+#fiscales-detalles,
+#otros-detalles {
+    background-color: #f7dfdb; 
+}
+
+.servicios h2 {
+    position: relative;
+    padding-bottom: 10px; 
+    margin-bottom: 20px;
+}
+
+.servicios h2::after {
+    content: '';
+    position: absolute;
+    width: 100px; 
+    height: 3px; 
+    background-color: #DAA520; 
+    bottom: 0;
+    left: 50%; 
+    transform: translateX(-50%);
+}
+
+.servicio-card a h3 {
+    font-size: 1.5em;
+    border-bottom: 2px solid #DAA520; 
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para títulos h2 en las secciones de detalles */
+#fiscales-detalles h2,
+#otros-detalles h2 {
+    font-weight: bold;
+    color: #555555;
+    font-size: 2.5em; /* Aumenta el tamaño de la fuente */
+}
+
+.servicios-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.servicio-card {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    flex: 1 1 400px;
+    text-align: center;
+}
+
+.servicio-card h3 {
+    font-size: 1.5em;
+    border-bottom: 2px solid #DAA520; 
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.servicio-img {
+    display: block;
+    margin: 0 auto;
+    width: auto;
+    height: 200px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Nuevos estilos para las listas */
+#fiscales-detalles ul,
+#otros-detalles ul {
+    list-style-type: none; /* Elimina las viñetas */
+    padding: 0;
+    margin-top: 20px;
+    text-align: center; /* Centra el texto de la lista */
+}
+
+#fiscales-detalles li,
+#otros-detalles li {
+    margin-bottom: 10px; /* Añade espacio entre los elementos de la lista */
+    line-height: 1.5;
+}
+
+.contacto {
+    background-color: #f7dfdb; 
+}
+
+.contacto h2 {
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.contacto h2::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: #DAA520;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contacto-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.descripcion-container {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.descripcion-personal {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.correo-personal, .telefono-personal, .whatsapp-link, .horario-atencion {
+    text-align: center;
+    font-weight: 500;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* --- Footer --- */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333333; 
+    color: #ddd;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .nav-menu ul {
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    .nav-menu li {
+        margin: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    
+    .servicios-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contacto-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .descripcion-container, .formulario-contacto {
+        flex: 1 1 100%;
+    }
+}
